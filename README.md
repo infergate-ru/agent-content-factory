@@ -26,7 +26,7 @@
 Для Claude Code — скопируйте папки в `~/.claude/skills/` (или в `.claude/skills/` проекта):
 
 ```bash
-git clone https://github.com/alvec7/agent-content-factory.git
+git clone https://github.com/infergate-ru/agent-content-factory.git
 cp -r agent-content-factory/{production-pipeline,promo-video,ui-explainer-video,social-card-series} ~/.claude/skills/
 ```
 
